@@ -1,0 +1,10 @@
+set,split,images,with_twin_in_train,byte_identical_in_train,pct
+aug6961_split,val,980,186,2,19.0
+aug6961_split,test,970,106,8,10.9
+drnabatjo,val,329,78,7,23.7
+drnabatjo,test,331,92,13,27.8
+new_olive_yolo,val,13250,2646,0,20.0
+new_olive_yolo,test,13250,2924,0,22.1
+tacna,val,150,74,0,49.3
+tacna,test,23,1,0,4.3
+uguz,test,680,156,24,22.9

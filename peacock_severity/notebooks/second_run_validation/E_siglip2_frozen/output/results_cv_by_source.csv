@@ -1,0 +1,5 @@
+model,input,source,leaf_dice,lesion_dice,lesion_dice_sure,sev_mae,sev_r,sev_mae_sure,sev_r_sure,healthy_sev_pred
+E,full,diker,0.952,0.844,0.843,2.296,0.923,1.983,0.956,0.242
+E,full,uguz,0.954,0.737,0.67,3.573,0.833,4.165,0.796,0.153
+E,leaf,diker,0.935,0.821,0.82,2.519,0.927,2.247,0.956,0.373
+E,leaf,uguz,0.938,0.692,0.642,3.892,0.801,4.105,0.771,0.154

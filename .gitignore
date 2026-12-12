@@ -1,0 +1,8 @@
+# The leaf and lesion mask dataset is published separately; unpack it here to run the analysis
+peacock_severity_data/olive_peacock_masks/
+# images written by peacock_severity/analysis/make_figures.py
+peacock_severity/analysis/figures/*.png
+peacock_severity/analysis/figures/*.pdf
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,6 @@
+,,,leaf_dice,leaf_dice,lesion_dice,lesion_dice,lesion_dice_sure,lesion_dice_sure,sev_mae,sev_mae,sev_r,sev_r,sev_mae_sure,sev_mae_sure,sev_r_sure,sev_r_sure,healthy_sev_pred,healthy_sev_pred
+,,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,input,exp,,,,,,,,,,,,,,,,
+A,full,cv,0.982,0.003,0.763,0.024,0.718,0.04,3.473,0.443,0.835,0.026,3.562,0.585,0.844,0.05,0.278,0.278
+A,full,diker->uguz,0.91,0.007,0.15,0.028,0.134,0.024,12.294,0.281,0.064,0.011,10.524,0.227,0.069,0.023,1.733,0.58
+A,full,uguz->diker,0.988,0.0,0.801,0.009,0.792,0.009,3.902,0.202,0.869,0.004,4.103,0.256,0.852,0.004,0.042,0.035

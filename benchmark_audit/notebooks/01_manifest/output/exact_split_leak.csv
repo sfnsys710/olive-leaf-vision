@@ -1,0 +1,10 @@
+set,split,files,identical_to_a_train_file
+uguz,test,680,24
+tacna,val,150,0
+tacna,test,23,0
+aug6961_split,val,980,2
+aug6961_split,test,970,8
+drnabatjo,val,329,7
+drnabatjo,test,331,13
+new_olive_yolo,val,13250,0
+new_olive_yolo,test,13250,0
